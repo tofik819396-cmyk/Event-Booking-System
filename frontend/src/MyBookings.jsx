@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { Ticket, CalendarDays, MapPin } from "lucide-react";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://eventx-backend-uqmk.onrender.com/api";
 
 function MyBookings() {
     const [bookings, setBookings] = useState([]);

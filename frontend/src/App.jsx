@@ -9,7 +9,7 @@ import Auth from "./Auth";
 import MyBookings from "./MyBookings";
 import AdminDashboard from "./AdminDashboard";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://eventx-backend-uqmk.onrender.com/api";
 
 function App() {
 
@@ -48,7 +48,7 @@ function App() {
     setBookingMessage("");
 
     try {
-      const response = await fetch("http://localhost:5000/api/bookings", {
+      const response = await fetch("https://eventx-backend-uqmk.onrender.com/api/bookings", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
